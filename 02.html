@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 在<head>标签中添加 -->
+    <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>标题</title>
+    <style>
+        /* span{
+           color:rgb(178, 178, 178)
+        } */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            }
+               /* 设置页面基础样式 */
+
+         /* 导航栏样式 */
+        .navbar {
+            background-color: #438ff9; 
+            padding: 25px 10px; /* 上下15px，左右20px内边距 */
+            position: sticky;
+            top: 0;        
+            z-index: 1000;
+        }    
+        /* 新增：主内容包装器 */
+        .main-content-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .navbar-container {    
+        max-width: 1200px;    
+        margin: 0 auto;      
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        }       
+        .navbar-title {
+            font-family: 'ZCOOL KuaiLe', cursive; /* 站酷快乐体 */
+            font-size: 60px;  
+            font-weight: bold;       
+            text-align: center;     
+            flex-grow: 1;    
+                
+        }
+        .navbar-search {
+            color: #333;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .cls{
+
+            color:rgb(255, 0, 0)
+        }
+        #id{
+            color:rgb(178, 178, 178)
+        }
+        a{
+            /* 去除超链接的下划线 */
+            text-decoration: none;
+        }
+        p{
+            /* 设置行高为2 */
+            line-height: 2;
+            /* 设置首行缩进为2em */
+            text-indent: 2em;
+        }
+        .container {
+                max-width: 60%;
+                padding: 50px 10px 110px 10px;
+                flex-shrink: 0;
+        }
+         .buttons-container {
+            width: 300px;
+            margin-top: 150px; /* 增加与上部分的间隙，值可根据需要调整 */
+            flex-shrink: 0;
+        }
+             /* 按钮样式 */
+        .button {
+            display: block;
+            width: 100%;
+            padding: 50px 20px;
+            margin-bottom: 60px; /* 按钮之间的垂直间隙 */
+            background-color: #888; /* 灰色背景 */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+             /* 按钮悬停效果 */
+        .button:hover {
+            background-color: #666; /* 鼠标悬停时颜色变深 */
+        }
+        
+
+
+    </style>
+</head>
+<body>
+
+
+    <div class="navbar">
+        <div class="navbar-container">
+          <div></div> <!-- 空div用于帮助标题居中 -->
+          <div class="navbar-title">招新平台</div>
+          <a href="#" class="navbar-search">搜索</a>
+        </div>
+      </div>
+    <div class="main-content-wrapper">
+     <div class="buttons-container">
+        <button class="button">按钮1</button>
+        <button class="button">按钮2</button>
+        <button class="button">按钮3</button>
+    </div>
+
+    <div class="container">  
+        <!-- 定义一个标题，内容为“这是一个标题” -->
+        <h1>这是一个标题</h1>
+        <!-- 定义一个超链接，内容是“百度一下”，链接到百度首页 -->
+        <!-- href:链接地址 url地址 -->
+        <a href="https://www.baidu.com">百度一下</a>   
+    
+    <span class="cls" id="id">2025-10-20</span>
+    <br>
+
+
+    <!-- 插入一张图片，内容为img/1.jpg -->
+    <img src="./img/1.jpg" alt="图片" width="600px", style="display: block; margin-left: auto;">
+
+    <!-- 插入一个视频，内容为video/1.mp4 -->
+    <!-- controls:添加视频控制器 -->
+    <video src="video/1.mp4" controls width="600px"></video>
+
+
+    <script>
+        alert("欢迎来到招新平台")
+    </script>
+
+</body>
+</html>
